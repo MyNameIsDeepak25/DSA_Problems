@@ -1,0 +1,12 @@
+Phase 1: Arrays (Top 10 Questions)
+#	Problem	Must Know
+1	Find Largest & Second Largest Element	⭐⭐⭐⭐⭐
+2	Remove Duplicates from Sorted Array	⭐⭐⭐⭐⭐
+3	Move All Zeroes to End	⭐⭐⭐⭐⭐
+4	Reverse an Array	⭐⭐⭐⭐
+5	Rotate Array by K Positions	⭐⭐⭐⭐
+6	Two Sum	⭐⭐⭐⭐⭐
+7	Find Missing Number	⭐⭐⭐⭐
+8	Find Duplicate Element	⭐⭐⭐⭐
+9	Merge Two Sorted Arrays	⭐⭐⭐⭐
+10	Maximum Subarray Sum (Kadane's Algorithm)	⭐⭐⭐

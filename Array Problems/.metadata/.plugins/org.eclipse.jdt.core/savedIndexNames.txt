@@ -1,0 +1,3 @@
+INDEX VERSION 1.131+C:\Users\Expert\Desktop\Coding Practice\Array Problems\.metadata\.plugins\org.eclipse.jdt.core
+2725665466.index
+1136505628.index
